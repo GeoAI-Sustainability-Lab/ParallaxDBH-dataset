@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+type: dataset
+title: "ParallaxDBH dataset: fixed-baseline smartphone stereo photographs of tree stems with tape-measured DBH"
+authors:
+  - family-names: Hsu
+    given-names: Yu-Chun
+    affiliation: "Department of Forestry, National Chung Hsing University; Smart Sustainable New Agriculture Research Center (SMARTer)"
+    email: bigq@nchu.edu.tw
+version: 1.0.0
+license: CC-BY-4.0
+repository-code: "https://github.com/GeoAI-Sustainability-Lab/ParallaxDBH-dataset"
+date-released: "2026-12-14"
+keywords:
+  - diameter at breast height
+  - DBH
+  - smartphone
+  - stereo photography
+  - fixed baseline
+  - forest inventory
