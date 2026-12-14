@@ -1,0 +1,16 @@
+released photographs: 3330 (campus 3000, forest 330); trees: 155
+not released (not in a tree/distance/pair/side folder): tree/8_流蘇_DBH_8.7/300/sample1/right/sample3/left/IMG_E6616.HEIC; byte-identical to tree/11_流蘇_DBH_13.5/200/sample3/left/IMG_E6616.HEIC
+not released (not in a tree/distance/pair/side folder): tree/8_流蘇_DBH_8.7/300/sample1/right/sample3/right/IMG_E6617.HEIC; byte-identical to tree/11_流蘇_DBH_13.5/200/sample3/right/IMG_E6617.HEIC
+edited copy: campus_T011_d200_p3_L_edited.HEIC (source IMG_E6616.HEIC) duplicates campus_T011_d200_p2_L.HEIC (source IMG_6616.HEIC)
+edited copy: campus_T011_d200_p3_R_edited.HEIC (source IMG_E6617.HEIC) duplicates campus_T011_d200_p2_R.HEIC (source IMG_6617.HEIC)
+edited copy: campus_T019_d250_p3_L_edited.HEIC (source IMG_E6869.HEIC) duplicates campus_T019_d250_p2_L.HEIC (source IMG_6869.HEIC)
+edited copy: campus_T019_d250_p3_R_edited.HEIC (source IMG_E6870.HEIC) duplicates campus_T019_d250_p2_R.HEIC (source IMG_6870.HEIC)
+edited copy: campus_T008_d300_p1_L_edited.HEIC (source IMG_E6538.HEIC) duplicates campus_T008_d300_p2_L.HEIC (source IMG_6538.HEIC)
+edited copy: campus_T008_d300_p1_R_edited.HEIC (source IMG_E6539.HEIC) duplicates campus_T008_d300_p2_R.HEIC (source IMG_6539.HEIC)
+privacy masks: 7802 rectangles in 2101 photographs, released as masked copies
+capture order: C30 300 cm pair 1: right photograph taken 31.3 s after the left
+capture order: T006 300 cm pair 3: right photograph taken 39.9 s after the left
+capture order: T011 250 cm pair 2: pair numbered before a pair taken earlier
+capture order: T093 250 cm pair 1: right photograph taken 28.6 s after the left
+capture order: T093 300 cm pair 1: right photograph taken 28.6 s after the left
+copied and verified: 1229 photographs released as taken
