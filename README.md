@@ -57,7 +57,7 @@ The GPS positions were recorded by the phone; the median horizontal error is 14.
 | Location | Content |
 |---|---|
 | GitHub (this repository) | Documentation, metadata, scripts and previews |
-| Zenodo (DOI added here when the record is published) | All photographs in HEIC and the same metadata |
+| Zenodo, [10.5281/zenodo.25232698](https://doi.org/10.5281/zenodo.25232698) | All photographs in HEIC and the same metadata |
 
 The photographs total 23.6 GB, more than a GitHub repository should hold, so they are only on Zenodo, in six zip files:
 
@@ -274,7 +274,9 @@ The photographs, metadata and scripts are licensed under [CC BY 4.0](https://cre
 
 ## Citation
 
-The DOI and citation will be added here when the dataset is published on Zenodo; until then, `CITATION.cff` gives the citation data.
+Hsu, Y.-C. (2026). ParallaxDBH dataset: fixed-baseline smartphone stereo photographs of tree stems with tape-measured DBH (Version v1.0.0) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25232698
+
+`CITATION.cff` holds the same citation data, which GitHub shows under "Cite this repository".
 
 ## Author and contact
 

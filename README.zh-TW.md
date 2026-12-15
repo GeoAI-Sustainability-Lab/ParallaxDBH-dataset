@@ -57,7 +57,7 @@
 | 位置 | 內容 |
 |---|---|
 | GitHub（本儲存庫） | 說明、後設資料、程式與預覽圖 |
-| Zenodo（DOI 於紀錄發布後補上） | 全部 HEIC 照片與同一份後設資料 |
+| Zenodo，[10.5281/zenodo.25232698](https://doi.org/10.5281/zenodo.25232698) | 全部 HEIC 照片與同一份後設資料 |
 
 照片共 23.6 GB，超過 GitHub 儲存庫建議的大小，因此照片只放在 Zenodo，分為 6 個 zip 檔：
 
@@ -274,7 +274,9 @@ python scripts/verify_release.py . --independent    # 不含 6 張編輯副本
 
 ## 引用
 
-資料集發布於 Zenodo 後，在此補上 DOI 與引用格式，在此之前請依 `CITATION.cff` 引用。
+Hsu, Y.-C. (2026). ParallaxDBH dataset: fixed-baseline smartphone stereo photographs of tree stems with tape-measured DBH (Version v1.0.0) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25232698
+
+`CITATION.cff` 為同一份引用資料，GitHub 的「Cite this repository」即依此顯示。
 
 ## 作者與聯絡
 

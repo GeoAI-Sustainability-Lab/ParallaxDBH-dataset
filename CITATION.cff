@@ -8,6 +8,12 @@ authors:
     affiliation: "Department of Forestry, National Chung Hsing University; Smart Sustainable New Agriculture Research Center (SMARTer)"
     email: bigq@nchu.edu.tw
 version: 1.0.0
+doi: 10.5281/zenodo.25232698
+url: "https://doi.org/10.5281/zenodo.25232698"
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.25232698
+    description: "Zenodo record of v1.0.0: the photographs and the content of this repository"
 license: CC-BY-4.0
 repository-code: "https://github.com/GeoAI-Sustainability-Lab/ParallaxDBH-dataset"
 date-released: "2026-12-14"
