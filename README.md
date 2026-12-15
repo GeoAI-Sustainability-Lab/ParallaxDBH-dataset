@@ -59,6 +59,8 @@ The GPS positions were recorded by the phone; the median horizontal error is 14.
 | GitHub (this repository) | Documentation, metadata, scripts and previews |
 | Zenodo, [10.5281/zenodo.25232698](https://doi.org/10.5281/zenodo.25232698) | All photographs in HEIC and the same metadata |
 
+The Zenodo record has not been published yet; the photographs will be available there once it is published, and until then the DOI above does not resolve.
+
 The photographs total 23.6 GB, more than a GitHub repository should hold, so they are only on Zenodo, in six zip files:
 
 | File | Content | Photographs | Size |
